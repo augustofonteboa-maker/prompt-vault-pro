@@ -1,0 +1,763 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompt Vault Pro · Copie o prompt</title>
+<meta name="description" content="Prompt completo para criar sua biblioteca de prompts fotográficos. É só copiar.">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0d;--card:#141418;--line:#26262d;--text:#ececef;--mute:#9a9aa5;--accent:#d8b26a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding:0 20px}
+main{max-width:820px;margin:0 auto;padding:64px 0 80px}
+header{text-align:center;margin-bottom:36px}
+.tag{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+h1{font-size:clamp(30px,6vw,48px);line-height:1.12;letter-spacing:-.02em;margin-bottom:14px}
+h1 span{display:block}
+header p:last-child{color:var(--mute)}
+button{font:inherit;font-weight:700;cursor:pointer;border:0;border-radius:12px;background:var(--accent);color:#17120a;transition:transform .15s,filter .15s}
+button:hover{filter:brightness(1.08);transform:translateY(-1px)}
+button:focus-visible,pre:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.main-btn{display:block;width:100%;padding:18px;font-size:17px;margin-bottom:20px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line);color:var(--mute);font-size:13px}
+.bar button{padding:7px 16px;font-size:13px;border-radius:8px}
+pre{max-height:60vh;overflow:auto;padding:22px;white-space:pre-wrap;overflow-wrap:anywhere;font:13.5px/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.how{margin-top:28px;color:var(--mute);text-align:center;font-size:14px}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#fff;color:#111;font-weight:700;font-size:14px;padding:12px 20px;border-radius:999px;transition:.25s;width:max-content;max-width:90vw;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="tag">Prompt Vault Pro</p>
+<h1><span>Sua biblioteca de prompts</span><span>pronta para ser criada</span></h1>
+<p>Copie o prompt, cole na sua IA e envie.</p>
+</header>
+<button type="button" class="main-btn" data-copy>Copiar prompt</button>
+<div class="box">
+<div class="bar"><span>Prompt completo</span><button type="button" data-copy>Copiar</button></div>
+<pre id="prompt" tabindex="0">
+# PROJETO: PROMPT VAULT PRO — BIBLIOTECA PREMIUM DE PROMPTS FOTOGRÁFICOS
+
+Quero que você desenvolva uma aplicação web completa, funcional e visualmente sofisticada chamada **PROMPT VAULT PRO**, destinada a armazenar, organizar, visualizar, editar, copiar e gerenciar prompts para geração de imagens por inteligência artificial.
+
+A aplicação deve ser desenvolvida em HTML5, CSS3 e JavaScript puro, em um único arquivo `index.html`, sem necessidade de frameworks, instalação de dependências, servidores ou banco de dados.
+
+O objetivo é construir uma biblioteca pessoal de prompts fotográficos, com estética premium, experiência de utilização intuitiva, organização visual refinada e armazenamento persistente local.
+
+Não quero uma simples demonstração visual. Quero uma aplicação funcional, com todas as funcionalidades implementadas e testadas.
+
+---
+
+# 1. OBJETIVO PRINCIPAL
+
+Desenvolva uma biblioteca visual de prompts, na qual cada prompt represente um projeto fotográfico, acompanhado de:
+
+- Imagem original de referência.
+- Título.
+- Categoria.
+- Descrição.
+- Prompt completo.
+- Favorito.
+- Data de cadastro.
+
+A aplicação deve permitir que eu adicione novos prompts pela interface, sem precisar editar o código.
+
+A biblioteca deve funcionar localmente no meu computador e permitir que eu organize minhas referências visuais e textos de maneira intuitiva.
+
+---
+
+# 2. IDENTIDADE VISUAL E DESIGN
+
+Crie uma interface inspirada em plataformas SaaS premium, ferramentas criativas profissionais e bibliotecas digitais modernas.
+
+## Estilo visual
+
+- Tema predominantemente escuro.
+- Fundo preto profundo ou grafite.
+- Cards em tons de carvão.
+- Bordas discretas.
+- Tipografia moderna, elegante e legível.
+- Espaçamento generoso.
+- Cantos arredondados.
+- Animações sutis.
+- Microinterações.
+- Transições suaves.
+- Ícones minimalistas.
+- Interface limpa, sem poluição visual.
+- Design responsivo.
+- Excelente experiência em desktop, tablet e celular.
+
+A aparência deve transmitir:
+
+- Exclusividade.
+- Organização.
+- Criatividade.
+- Sofisticação.
+- Tecnologia.
+- Profissionalismo.
+
+Evite aparência de painel administrativo genérico.
+
+Utilize uma hierarquia visual clara, com imagens como principal elemento visual da biblioteca.
+
+---
+
+# 3. CABEÇALHO
+
+Crie um cabeçalho moderno contendo:
+
+- Logo tipográfico PROMPT VAULT PRO.
+- Subtítulo: Minha biblioteca pessoal de prompts.
+- Contador total de prompts.
+- Botão para adicionar novo prompt.
+- Botão para importar biblioteca.
+- Botão para exportar biblioteca.
+
+O cabeçalho deve ser elegante, discreto e responsivo.
+
+---
+
+# 4. SISTEMA DE PESQUISA
+
+Implemente uma barra de pesquisa funcional.
+
+A pesquisa deve localizar prompts por:
+
+- Título.
+- Descrição.
+- Categoria.
+- Conteúdo completo do prompt.
+
+A pesquisa deve funcionar instantaneamente, sem necessidade de pressionar Enter.
+
+Inclua um atalho de teclado:
+
+- CMD + K no Mac.
+- CTRL + K no Windows.
+
+O atalho deverá focar automaticamente no campo de pesquisa.
+
+---
+
+# 5. SISTEMA DE CATEGORIAS
+
+Crie filtros de categorias com navegação intuitiva.
+
+Categorias iniciais:
+
+- Todos.
+- Retratos profissionais.
+- Fotografia editorial.
+- Streetwear.
+- Preto e branco.
+- Lifestyle.
+- Cinematográfico.
+- Criativos.
+
+As categorias devem funcionar como filtros reais.
+
+Ao selecionar uma categoria, somente os prompts correspondentes deverão ser exibidos.
+
+A categoria selecionada deverá apresentar um estado visual ativo.
+
+Permita também que novos prompts sejam cadastrados em qualquer uma dessas categorias.
+
+---
+
+# 6. FAVORITOS
+
+Implemente um sistema de favoritos funcional.
+
+Cada card deverá possuir um botão de favorito.
+
+Ao favoritar:
+
+- O botão deverá mudar visualmente.
+- O prompt deverá ser marcado como favorito.
+- A informação deverá ser salva localmente.
+- O favorito deverá continuar ativo após fechar e reabrir o navegador.
+
+Crie também um filtro para exibir somente os prompts favoritos.
+
+---
+
+# 7. CARDS DA BIBLIOTECA
+
+Cada prompt deverá ser apresentado em um card visualmente sofisticado.
+
+## Estrutura do card
+
+1. Imagem de referência.
+2. Categoria.
+3. Botão de favorito.
+4. Título.
+5. Descrição resumida.
+6. Botão COPIAR PROMPT.
+7. Botão VISUALIZAR.
+8. Botão EDITAR, acessível de forma discreta.
+
+## Imagens
+
+As imagens deverão ter destaque visual.
+
+Preserve a proporção original de cada imagem, sem distorções.
+
+Utilize:
+
+- `object-fit: contain` ou uma estratégia de apresentação que preserve a imagem sem cortes importantes.
+- Fundo escuro para imagens com proporções diferentes.
+- Bordas discretas.
+- Transições suaves ao passar o mouse.
+
+Não distorça as imagens.
+
+Não substitua as imagens cadastradas por imagens genéricas.
+
+Não use imagens externas para substituir os arquivos originais.
+
+## Interações
+
+Ao passar o mouse sobre o card:
+
+- Aplique uma elevação sutil.
+- Realize uma transição suave.
+- Destaque discretamente as bordas.
+
+Não exagerar nos efeitos.
+
+---
+
+# 8. CÓPIA DOS PROMPTS
+
+Implemente um botão COPIAR PROMPT em cada card.
+
+Ao clicar:
+
+- Copie o prompt completo.
+- Utilize a Clipboard API quando disponível.
+- Utilize uma alternativa compatível quando a Clipboard API não estiver disponível.
+- Exiba uma notificação de sucesso.
+- Não copie somente a descrição.
+- Não copie o título ou elementos desnecessários.
+- Copie exclusivamente o conteúdo integral do prompt.
+
+A notificação deverá ser elegante, discreta e desaparecer automaticamente.
+
+Exemplo:
+
+PROMPT COPIADO COM SUCESSO.
+
+Caso a cópia falhe, exiba uma mensagem de erro apropriada.
+
+---
+
+# 9. VISUALIZAÇÃO COMPLETA DO PROMPT
+
+Ao clicar em VISUALIZAR, abra uma modal elegante.
+
+A modal deverá apresentar:
+
+- Imagem ampliada.
+- Título.
+- Categoria.
+- Descrição.
+- Texto completo do prompt.
+- Botão COPIAR PROMPT.
+- Botão EDITAR.
+- Botão FECHAR.
+
+O texto completo deverá:
+
+- Ser facilmente selecionável.
+- Permitir leitura confortável.
+- Permitir copiar manualmente.
+- Preservar quebras de linha.
+- Preservar parágrafos.
+- Preservar a estrutura original do prompt.
+
+A modal deverá possuir:
+
+- Fundo escurecido.
+- Animação suave.
+- Bordas arredondadas.
+- Responsividade.
+- Rolagem independente quando necessário.
+
+Não corte o texto do prompt.
+
+---
+
+# 10. CADASTRO DE NOVOS PROMPTS
+
+Implemente um formulário completo de cadastro.
+
+O formulário deverá possuir:
+
+## Campos
+
+- Título.
+- Categoria.
+- Descrição.
+- Imagem de referência.
+- Texto completo do prompt.
+
+## Campo de imagem
+
+Permita duas formas de cadastrar imagens:
+
+### Opção A — Caminho relativo
+
+Permita informar manualmente um caminho relativo.
+
+Exemplo:
+
+`imagens/retrato01.jpg`
+
+### Opção B — Selecionar arquivo
+
+Disponibilize um botão para selecionar uma imagem diretamente do computador.
+
+Utilize o seletor de arquivos do navegador.
+
+A imagem selecionada deverá ser visualizada antes de salvar.
+
+Não transforme imagens em Base64.
+
+Não envie imagens para servidores.
+
+Não faça upload para serviços externos.
+
+Explique claramente as limitações de segurança dos navegadores para caminhos de arquivos locais.
+
+O cadastro deverá permitir salvar o prompt mesmo que a imagem seja opcional.
+
+## Salvamento
+
+Ao clicar em SALVAR PROMPT:
+
+- Valide os campos obrigatórios.
+- Salve o prompt.
+- Atualize a biblioteca automaticamente.
+- Atualize o contador.
+- Atualize a interface.
+- Exiba uma notificação de sucesso.
+- Feche o formulário.
+
+Não exija que eu edite o HTML para cadastrar novos prompts.
+
+---
+
+# 11. EDIÇÃO DE PROMPTS
+
+Todos os prompts cadastrados deverão poder ser editados.
+
+Ao clicar em EDITAR:
+
+- Abra o formulário de cadastro.
+- Preencha os campos com os dados existentes.
+- Permita alterar o título.
+- Permita alterar a categoria.
+- Permita alterar a descrição.
+- Permita alterar o caminho da imagem.
+- Permita alterar o texto completo do prompt.
+
+Ao salvar:
+
+- Atualize o prompt existente.
+- Não crie duplicatas.
+- Preserve o ID original.
+- Preserve o status de favorito, salvo alteração explícita.
+- Atualize a interface.
+
+---
+
+# 12. EXCLUSÃO
+
+Implemente a exclusão de prompts.
+
+Antes de excluir:
+
+- Solicite confirmação.
+- Identifique claramente o prompt que será excluído.
+
+Ao confirmar:
+
+- Exclua o prompt.
+- Atualize a biblioteca.
+- Atualize o contador.
+- Atualize os filtros.
+- Exiba uma notificação.
+
+Não exclua sem confirmação.
+
+---
+
+# 13. CARREGAMENTO E ORGANIZAÇÃO DAS IMAGENS LOCAIS
+
+Esta é uma das partes mais importantes da aplicação.
+
+As imagens deverão ser armazenadas em pastas locais do meu computador.
+
+Estrutura desejada:
+
+MinhaBiblioteca/
+
+├── index.html
+
+└── imagens/
+
+    ├── retrato01.jpg
+
+    ├── editorial01.png
+
+    ├── streetwear01.jpg
+
+    └── cinematografico01.jpg
+
+Utilize caminhos relativos.
+
+Exemplo:
+
+`imagens/retrato01.jpg`
+
+## Regras obrigatórias
+
+- Não converta imagens para Base64.
+- Não armazene imagens no localStorage.
+- Não faça upload de imagens.
+- Não utilize servidores externos.
+- Não utilize imagens remotas para substituir imagens cadastradas.
+- Não utilize caminhos absolutos específicos de um usuário como padrão.
+- Utilize caminhos relativos sempre que possível.
+
+## Compatibilidade
+
+A aplicação deverá funcionar ao abrir o `index.html` diretamente no navegador.
+
+Considere as limitações de segurança do navegador relacionadas ao acesso de arquivos locais.
+
+Se o navegador não permitir que uma imagem selecionada seja persistida como caminho utilizável:
+
+- Informe isso claramente.
+- Disponibilize a seleção da imagem para pré-visualização.
+- Não simule persistência de imagem quando ela não existe.
+- Não salve URLs temporárias de blob como caminhos permanentes.
+- Oriente o usuário a manter as imagens dentro da pasta da biblioteca e utilizar caminhos relativos.
+
+## Tratamento de erros
+
+Se a imagem não for encontrada:
+
+- Não quebre o card.
+- Não interrompa a aplicação.
+- Exiba um placeholder visual elegante.
+- Informe que o caminho da imagem precisa ser verificado.
+
+---
+
+# 14. ARMAZENAMENTO LOCAL
+
+Utilize `localStorage` para armazenar os dados da biblioteca.
+
+Armazene:
+
+- ID.
+- Título.
+- Categoria.
+- Descrição.
+- Texto completo do prompt.
+- Caminho relativo da imagem.
+- Favorito.
+- Data de criação.
+- Data de atualização.
+
+Não armazene as imagens no localStorage.
+
+A aplicação deverá:
+
+- Salvar automaticamente.
+- Recuperar os dados ao abrir novamente.
+- Manter os dados após atualizar a página.
+- Evitar duplicação de prompts.
+- Tratar erros de armazenamento.
+- Tratar dados JSON corrompidos.
+- Não apagar os dados existentes durante atualizações da aplicação.
+
+A persistência deverá funcionar de forma confiável dentro das limitações do navegador.
+
+---
+
+# 15. IMPORTAÇÃO E EXPORTAÇÃO
+
+Implemente um sistema de backup completo.
+
+## Exportação
+
+Crie um botão EXPORTAR BIBLIOTECA.
+
+Ao clicar:
+
+- Exporte os dados da biblioteca em JSON.
+- Inclua títulos.
+- Descrições.
+- Categorias.
+- Textos dos prompts.
+- Caminhos das imagens.
+- Favoritos.
+- IDs.
+- Datas.
+
+O arquivo deverá ser baixado automaticamente.
+
+Nome sugerido:
+
+`prompt-vault-backup.json`
+
+## Importação
+
+Crie um botão IMPORTAR BIBLIOTECA.
+
+Permita selecionar um arquivo JSON.
+
+Ao importar:
+
+- Valide o arquivo.
+- Verifique a estrutura.
+- Informe quantos prompts serão importados.
+- Solicite confirmação.
+- Preserve os prompts existentes.
+- Evite duplicações indevidas.
+- Permita restaurar a biblioteca.
+- Exiba mensagens de sucesso ou erro.
+
+Não apague a biblioteca atual sem confirmação explícita.
+
+---
+
+# 16. ORDENAÇÃO
+
+Implemente opções de ordenação:
+
+- Mais recentes.
+- Mais antigos.
+- A–Z.
+- Z–A.
+
+A ordenação deverá funcionar em conjunto com os filtros e a pesquisa.
+
+---
+
+# 17. ESTADO VAZIO
+
+Quando a biblioteca não possuir prompts ou quando a pesquisa não encontrar resultados:
+
+Crie uma interface elegante de estado vazio.
+
+Ela deverá apresentar:
+
+- Ícone discreto.
+- Mensagem contextual.
+- Orientação.
+- Botão para adicionar prompt, quando apropriado.
+
+Não exiba uma tela vazia ou quebrada.
+
+---
+
+# 18. RESPONSIVIDADE
+
+A interface deverá funcionar perfeitamente em:
+
+- Desktop.
+- Notebook.
+- Tablet.
+- Celular.
+
+## Desktop
+
+- Grid de cards.
+- Barra de pesquisa ampla.
+- Categorias organizadas.
+- Cabeçalho equilibrado.
+
+## Tablet
+
+- Grid adaptável.
+- Controles reorganizados.
+- Espaçamento confortável.
+
+## Celular
+
+- Cards em uma coluna.
+- Botões acessíveis.
+- Modal adaptada à tela.
+- Formulários em uma coluna.
+- Pesquisa ocupando toda a largura.
+- Categorias com rolagem ou quebra de linha.
+- Sem overflow horizontal.
+
+---
+
+# 19. ACESSIBILIDADE E EXPERIÊNCIA
+
+Implemente:
+
+- Contraste adequado.
+- Labels nos formulários.
+- Navegação por teclado.
+- Estados de foco.
+- Botões com nomes acessíveis.
+- Modais com controle de fechamento.
+- Escape para fechar modais.
+- Feedback de ações.
+- Mensagens de erro claras.
+
+Evite elementos decorativos que prejudicam a usabilidade.
+
+---
+
+# 20. TECNOLOGIAS
+
+Utilize exclusivamente:
+
+- HTML5.
+- CSS3.
+- JavaScript puro.
+
+Não utilizar:
+
+- React.
+- Vue.
+- Angular.
+- Node.js.
+- Banco de dados.
+- Frameworks.
+- Bibliotecas que exijam instalação.
+- APIs externas.
+- Dependências obrigatórias de internet.
+
+A aplicação deverá ser autossuficiente.
+
+---
+
+# 21. ESTRUTURA DO CÓDIGO
+
+Organize o código de maneira clara.
+
+Mesmo que tudo esteja em um único arquivo:
+
+- Separe visualmente HTML, CSS e JavaScript.
+- Organize funções por responsabilidade.
+- Utilize nomes claros.
+- Evite código duplicado.
+- Utilize funções reutilizáveis.
+- Evite erros de sintaxe.
+- Evite manipulação insegura de HTML com dados do usuário.
+- Utilize validação.
+- Utilize escape de dados quando necessário.
+
+O arquivo final deverá ser:
+
+`index.html`
+
+---
+
+# 22. TESTES OBRIGATÓRIOS
+
+Antes de entregar, verifique:
+
+- A página abre sem erros.
+- A biblioteca renderiza.
+- As imagens locais carregam.
+- Os caminhos relativos funcionam.
+- O cadastro funciona.
+- A edição funciona.
+- A exclusão funciona.
+- A pesquisa funciona.
+- As categorias funcionam.
+- Os favoritos funcionam.
+- O filtro de favoritos funciona.
+- A cópia dos prompts funciona.
+- A modal funciona.
+- A importação funciona.
+- A exportação funciona.
+- A ordenação funciona.
+- O armazenamento persiste após atualização.
+- A interface é responsiva.
+- Os botões funcionam.
+- O JavaScript não apresenta erros.
+
+Não declare funcionalidades testadas se elas não foram efetivamente verificadas.
+
+Corrija todos os problemas identificados antes de finalizar.
+
+---
+
+# 23. ENTREGA
+
+Entregue:
+
+1. O arquivo `index.html` completo.
+2. Uma aplicação realmente funcional.
+3. Uma estrutura de pastas recomendada para as imagens.
+4. Instruções simples para abrir a aplicação.
+5. Instruções de backup e restauração.
+6. Explicação das limitações de imagens locais, quando aplicável.
+
+Se possível, entregue também um ZIP contendo:
+
+- `index.html`.
+- Pasta `imagens/`.
+- Imagens de demonstração, se fornecidas.
+
+---
+
+# PRIORIDADE ABSOLUTA
+
+A prioridade é construir uma biblioteca de prompts premium, funcional, intuitiva, visualmente refinada e confiável.
+
+Não entregue apenas uma interface estática.
+
+Não invente funcionalidades que não funcionam.
+
+Não substitua imagens reais por placeholders sem informar.
+
+Não remova funcionalidades durante atualizações.
+
+Quero uma aplicação que eu realmente possa utilizar diariamente para organizar minha coleção de prompts fotográficos.
+
+Construa a aplicação completa.</pre>
+</div>
+<p class="how">Funciona em IAs que geram código, como Claude, ChatGPT e Gemini.</p>
+</main>
+<div class="toast" role="status" aria-live="polite"></div>
+<script>
+const source = document.getElementById('prompt');
+const toast = document.querySelector('.toast');
+let timer;
+function notify(msg){
+  toast.textContent = msg; toast.classList.add('on');
+  clearTimeout(timer); timer = setTimeout(() => toast.classList.remove('on'), 2600);
+}
+function fallback(text){
+  const a = document.createElement('textarea');
+  a.value = text; a.readOnly = true; a.style.cssText = 'position:fixed;opacity:0';
+  document.body.appendChild(a); a.select(); a.setSelectionRange(0, text.length);
+  let ok = false;
+  try { ok = document.execCommand('copy'); } catch (e) {}
+  a.remove(); return ok;
+}
+async function copy(){
+  const text = source.textContent;
+  let ok = false;
+  try { await navigator.clipboard.writeText(text); ok = true; } catch (e) { ok = fallback(text); }
+  notify(ok ? 'Prompt copiado com sucesso' : 'Não deu para copiar. Selecione o texto e copie.');
+}
+document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', copy));
+</script>
+</body>
+</html>
